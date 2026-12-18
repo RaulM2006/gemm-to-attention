@@ -1,0 +1,26 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*venv/
+.venv/
+
+# C++ / CUDA build artifacts
+build/
+dist/
+*.egg-info/
+*.so
+*.o
+*.a
+*.cubin
+*.fatbin
+
+# Nsight profiler reports (keep summaries/CSVs, ignore huge raw reports)
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+*.qdrep
+
+# OS / Editor
+.DS_Store
+.vscode/
